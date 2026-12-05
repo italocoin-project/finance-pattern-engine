@@ -1,2 +1,3 @@
 {"timestamp_utc":"2026-12-05T01:09:48+00:00","source":"public_spot_ticker_apis","quotes":{"SUI":{"binance":0.5466,"coinbase":0.5449,"okx":0.5454,"kraken":0.5448}}}
 {"timestamp_utc":"2026-12-05T09:07:04+00:00","source":"public_spot_ticker_apis","quotes":{"SUI":{"binance":0.5669,"coinbase":0.5664,"okx":0.5669,"kraken":0.5661}}}
+{"timestamp_utc":"2026-12-05T17:56:30+00:00","source":"public_spot_ticker_apis","quotes":{"SUI":{"binance":0.567,"coinbase":0.567,"okx":0.5672,"kraken":0.5662}}}
