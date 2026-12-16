@@ -1,2 +1,3 @@
 {"timestamp_utc":"2026-12-16T03:48:15+00:00","source":"public_spot_ticker_apis","quotes":{"INJ":{"binance":4.796,"coinbase":4.789,"okx":4.798,"kraken":4.785}}}
 {"timestamp_utc":"2026-12-16T14:56:38+00:00","source":"public_spot_ticker_apis","quotes":{"INJ":{"binance":4.717,"coinbase":4.71,"okx":4.724,"kraken":4.718}}}
+{"timestamp_utc":"2026-12-16T22:34:02+00:00","source":"public_spot_ticker_apis","quotes":{"INJ":{"binance":4.706,"coinbase":4.694,"okx":4.699,"kraken":4.7}}}
