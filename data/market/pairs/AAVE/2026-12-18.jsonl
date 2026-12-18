@@ -1,3 +1,4 @@
 {"timestamp_utc":"2026-12-18T02:42:41+00:00","source":"public_spot_ticker_apis","quotes":{"AAVE":{"binance":91.61,"coinbase":91.53,"okx":91.62,"kraken":91.56}}}
 {"timestamp_utc":"2026-12-18T08:52:15+00:00","source":"public_spot_ticker_apis","quotes":{"AAVE":{"binance":92.54,"coinbase":92.44,"okx":92.58,"kraken":92.44}}}
 {"timestamp_utc":"2026-12-18T15:34:05+00:00","source":"public_spot_ticker_apis","quotes":{"AAVE":{"binance":92.65,"coinbase":92.56,"okx":92.69,"kraken":92.61}}}
+{"timestamp_utc":"2026-12-18T23:35:12+00:00","source":"public_spot_ticker_apis","quotes":{"AAVE":{"binance":97.23,"coinbase":97.1,"okx":97.26,"kraken":97.08}}}
