@@ -3,3 +3,4 @@
 {"timestamp_utc":"2026-12-20T10:58:43+00:00","source":"public_spot_ticker_apis","quotes":{"ETH":{"binance":1547.61,"coinbase":1546.56,"okx":1547.65,"kraken":1547.14}}}
 {"timestamp_utc":"2026-12-20T16:03:04+00:00","source":"public_spot_ticker_apis","quotes":{"ETH":{"binance":1532.33,"coinbase":1530.94,"okx":1532.35,"kraken":1531.08}}}
 {"timestamp_utc":"2026-12-20T19:58:06+00:00","source":"public_spot_ticker_apis","quotes":{"ETH":{"binance":1555.36,"coinbase":1554.5,"okx":1555.66,"kraken":1554.5}}}
+{"timestamp_utc":"2026-12-20T23:21:14+00:00","source":"public_spot_ticker_apis","quotes":{"ETH":{"binance":1536.76,"coinbase":1535.33,"okx":1536.42,"kraken":1535.09}}}
