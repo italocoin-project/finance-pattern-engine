@@ -1,3 +1,4 @@
 {"timestamp_utc":"2026-12-20T00:16:31+00:00","source":"public_spot_ticker_apis","quotes":{"AVAX":{"binance":6.135,"coinbase":6.128,"okx":6.134,"kraken":6.123}}}
 {"timestamp_utc":"2026-12-20T05:20:27+00:00","source":"public_spot_ticker_apis","quotes":{"AVAX":{"binance":6.01,"coinbase":6.005,"okx":6.009,"kraken":6.007}}}
 {"timestamp_utc":"2026-12-20T10:58:43+00:00","source":"public_spot_ticker_apis","quotes":{"AVAX":{"binance":6.027,"coinbase":6.021,"okx":6.025,"kraken":6.018}}}
+{"timestamp_utc":"2026-12-20T16:03:04+00:00","source":"public_spot_ticker_apis","quotes":{"AVAX":{"binance":5.971,"coinbase":5.968,"okx":5.976,"kraken":5.975}}}
