@@ -1,3 +1,4 @@
 {"timestamp_utc":"2026-12-31T01:21:36+00:00","source":"public_spot_ticker_apis","quotes":{"BNB":{"binance":474.2,"coinbase":474.0,"okx":474.69}}}
 {"timestamp_utc":"2026-12-31T08:14:15+00:00","source":"public_spot_ticker_apis","quotes":{"BNB":{"binance":474.8,"coinbase":474.15,"okx":474.82}}}
 {"timestamp_utc":"2026-12-31T16:30:45+00:00","source":"public_spot_ticker_apis","quotes":{"BNB":{"binance":460.9,"coinbase":460.25,"okx":461.02}}}
+{"timestamp_utc":"2026-12-31T22:08:10+00:00","source":"public_spot_ticker_apis","quotes":{"BNB":{"binance":463.7,"coinbase":463.18,"okx":463.67}}}
